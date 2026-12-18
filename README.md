@@ -32,7 +32,7 @@ Hi, I'm **Mohammad Mahdi** 👋 A DevOps engineer and junior backend developer b
 
 <sub>RIGHT NOW</sub>
 
-- 🔨 **Sarmiz** · building it from the ground up
+- 🔨 **[Sarmiz](https://github.com/Tecso-Dev/sarmiz)** · building it from the ground up
 - 📚 Deepening Kubernetes and CI/CD
 - 🧠 Learning ML / DL
 - 🤝 **Open to collaboration**
@@ -50,6 +50,7 @@ Hi, I'm **Mohammad Mahdi** 👋 A DevOps engineer and junior backend developer b
 <a href="https://github.com/Moh4mmadNSZ/MiniBank"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Moh4mmadNSZ&repo=MiniBank&theme=tokyonight&hide_border=true" alt="MiniBank" /></a>
 <a href="https://github.com/Moh4mmadNSZ/UniFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Moh4mmadNSZ&repo=UniFlow&theme=tokyonight&hide_border=true" alt="UniFlow" /></a>
 <a href="https://github.com/Moh4mmadNSZ/snaplink"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Moh4mmadNSZ&repo=snaplink&theme=tokyonight&hide_border=true" alt="SnapLink" /></a>
+<a href="https://github.com/Tecso-Dev/sarmiz"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tecso-Dev&repo=sarmiz&theme=tokyonight&hide_border=true" alt="Sarmiz" /></a>
 
 </div>
 
