@@ -27,7 +27,7 @@
 <tr>
 <td width="34%" valign="top" align="center">
 
-<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/portrait.jpg" width="100%" alt="Portrait" />
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/whoami.jpg" width="100%" alt="Working in the dark" />
 
 </td>
 <td width="66%" valign="top">
