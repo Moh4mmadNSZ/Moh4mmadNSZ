@@ -23,7 +23,14 @@
 
 ## `// whoami`
 
-<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/whoami.jpg" width="100%" alt="Working in the dark" />
+<table width="100%">
+<tr>
+<td width="34%" valign="top" align="center">
+
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/portrait.jpg" width="100%" alt="Portrait" />
+
+</td>
+<td width="66%" valign="top">
 
 I'm **Mohammad Mahdi**, a DevOps engineer and junior backend developer from **Urmia**, studying Computer Engineering at **Islamic Azad University of Urmia**. I work with the **[Tecso-Dev](https://github.com/Tecso-Dev)** team, building and automating backend systems in **Go** and **Python** and shipping them on **Docker** and **Kubernetes**. I also build apps with **Dart / Flutter** and spend my free time exploring **machine learning and deep learning**. I like turning messy manual work into clean, repeatable pipelines.
 
@@ -39,6 +46,10 @@ building:  Sarmiz
 speaks:    [English, Persian, Turkish]
 status:    open to collaboration
 ```
+
+</td>
+</tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
 
