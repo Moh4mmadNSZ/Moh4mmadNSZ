@@ -23,14 +23,7 @@
 
 ## `// whoami`
 
-<table width="100%">
-<tr>
-<td width="34%" valign="top" align="center">
-
-<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/portrait.jpg" width="100%" alt="Portrait" />
-
-</td>
-<td width="66%" valign="top">
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/whoami.jpg" width="100%" alt="Working in the dark" />
 
 I'm **Mohammad Mahdi**, a DevOps engineer and junior backend developer from **Urmia**, studying Computer Engineering at **Islamic Azad University of Urmia**. I work with the **[Tecso-Dev](https://github.com/Tecso-Dev)** team, building and automating backend systems in **Go** and **Python** and shipping them on **Docker** and **Kubernetes**. I also build apps with **Dart / Flutter** and spend my free time exploring **machine learning and deep learning**. I like turning messy manual work into clean, repeatable pipelines.
 
@@ -47,9 +40,15 @@ speaks:    [English, Persian, Turkish]
 status:    open to collaboration
 ```
 
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
+
+## `// terminal`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/terminal.svg" width="100%" alt="Terminal" />
+
+</div>
 
 <img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
 
@@ -57,20 +56,12 @@ status:    open to collaboration
 
 <table width="100%">
 <tr>
-<td width="50%" align="center">
-<a href="https://github.com/Moh4mmadNSZ/MiniBank"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Moh4mmadNSZ&repo=MiniBank&bg_color=000000&text_color=d4d4d4&title_color=ffffff&icon_color=ffffff&border_color=262626" alt="MiniBank" /></a>
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/Moh4mmadNSZ/UniFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Moh4mmadNSZ&repo=UniFlow&bg_color=000000&text_color=d4d4d4&title_color=ffffff&icon_color=ffffff&border_color=262626" alt="UniFlow" /></a>
-</td>
+<td width="50%" align="center"><a href="https://github.com/Moh4mmadNSZ/MiniBank"><img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/project-minibank.svg" width="100%" alt="MiniBank" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/Moh4mmadNSZ/UniFlow"><img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/project-uniflow.svg" width="100%" alt="UniFlow" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<a href="https://github.com/Moh4mmadNSZ/snaplink"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Moh4mmadNSZ&repo=snaplink&bg_color=000000&text_color=d4d4d4&title_color=ffffff&icon_color=ffffff&border_color=262626" alt="SnapLink" /></a>
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/Tecso-Dev/sarmiz"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tecso-Dev&repo=sarmiz&bg_color=000000&text_color=d4d4d4&title_color=ffffff&icon_color=ffffff&border_color=262626" alt="Sarmiz" /></a>
-</td>
+<td width="50%" align="center"><a href="https://github.com/Moh4mmadNSZ/snaplink"><img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/project-snaplink.svg" width="100%" alt="SnapLink" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/Tecso-Dev/sarmiz"><img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/project-sarmiz.svg" width="100%" alt="Sarmiz" /></a></td>
 </tr>
 </table>
 
@@ -108,12 +99,19 @@ status:    open to collaboration
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Moh4mmadNSZ&show_icons=true&count_private=true&bg_color=000000&text_color=d4d4d4&title_color=ffffff&icon_color=ffffff&border_color=262626" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moh4mmadNSZ&layout=compact&bg_color=000000&text_color=d4d4d4&title_color=ffffff&border_color=262626" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/stats.svg" width="100%" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/activity.svg" width="100%" alt="Activity chart" />
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/langs.svg" width="100%" alt="Languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Moh4mmadNSZ&theme=dark&background=000000&border=262626&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=9ca3af&dates=6b7280" alt="Streak stats" />
+</div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Moh4mmadNSZ&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&title_color=ffffff" width="100%" alt="Activity graph" />
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
+
+## `// contribution_snake`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/output/snake.svg" width="100%" alt="Contribution snake" />
 
 </div>
 
