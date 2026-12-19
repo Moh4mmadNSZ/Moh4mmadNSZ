@@ -110,7 +110,7 @@ I'm **Mohammad Mahdi**, a DevOps engineer and junior backend developer from **Ur
 <details open>
 <summary><b>EN</b></summary>
 <br />
-I'm Mohammad Mahdi, a DevOps engineer and junior backend developer from Urmia. I like building things that run reliably: clean Go and Python services, containerized and deployed with Kubernetes. I'm currently building <b>Sarmiz</b> and I'm open to collaboration. Feel free to reach out!
+I like the part of software that starts after the code is written: getting it built, shipped and running without drama. At Tecso-Dev I work on backend services in Go and Python and the Docker and Kubernetes plumbing underneath them, while studying Computer Engineering in Urmia. Outside the pipeline I tinker with Flutter and keep one eye on machine learning. Right now I'm building <b>Sarmiz</b>. If you've got something worth shipping, let's talk.
 </details>
 
 <details>
@@ -118,7 +118,7 @@ I'm Mohammad Mahdi, a DevOps engineer and junior backend developer from Urmia. I
 <br />
 <div dir="rtl" align="right">
 
-سلام! من محمدمهدی نصیرزاده هستم، مهندس DevOps و برنامه‌نویس بک‌اند (در سطح جونیور) از ارومیه. دانشجوی مهندسی کامپیوتر دانشگاه آزاد ارومیه‌ام و با تیم Tecso-Dev کار می‌کنم. به ساخت سرویس‌های پایدار با Go و Python، کانتینرسازی با Docker و استقرار روی Kubernetes علاقه دارم. این روزها روی پروژه‌ی <b>سرمیز (Sarmiz)</b> کار می‌کنم و دنبال همکاری هستم. خوشحال می‌شم در ارتباط باشیم.
+از اون آدم‌هام که فکر می‌کنن کار واقعی بعد از نوشتن کد شروع می‌شه: اینکه سیستم بیلد بشه، بالا بیاد و بی‌دردسر کار کنه. تو Tecso-Dev روی سرویس‌های بک‌اند با Go و Python و زیرساخت Docker و Kubernetes زیرشون کار می‌کنم و کنارش مهندسی کامپیوتر می‌خونم. بین این‌ها با Flutter ور می‌رم و یه چشمم هم همیشه به یادگیری ماشین و هوش مصنوعیه. این روزها مشغول ساختن <b>سرمیز (Sarmiz)</b> هستم. اگه ایده‌ای داری که ارزش ساخته شدن داره، بیا حرف بزنیم.
 
 </div>
 </details>
@@ -126,7 +126,7 @@ I'm Mohammad Mahdi, a DevOps engineer and junior backend developer from Urmia. I
 <details>
 <summary><b>TR</b></summary>
 <br />
-Merhaba! Ben Muhammed Mehdi Nasirzade, Urmiye'de yaşayan bir DevOps mühendisi ve junior backend geliştiriciyim. Urmiye Azad Üniversitesi'nde Bilgisayar Mühendisliği okuyorum ve Tecso-Dev ekibiyle çalışıyorum. Go ve Python ile güvenilir servisler yazmayı, Docker ve Kubernetes ile yayına almayı seviyorum. Şu an <b>Sarmiz</b> projesini geliştiriyorum ve iş birliğine açığım. Bana ulaşabilirsiniz!
+Yazılımın asıl işinin kod yazıldıktan sonra başladığını düşünenlerdenim: build edilsin, yayına çıksın, sorunsuz çalışsın. Tecso-Dev'de Go ve Python ile backend servisleri ve altlarındaki Docker ve Kubernetes altyapısı üzerinde çalışıyorum; bir yandan Urmiye'de Bilgisayar Mühendisliği okuyorum. Arada Flutter ile bir şeyler kurcalıyor, makine öğrenmesini de yakından takip ediyorum. Şu an <b>Sarmiz</b>'i geliştiriyorum. Yayına değer bir fikrin varsa konuşalım.
 </details>
 
 <img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
