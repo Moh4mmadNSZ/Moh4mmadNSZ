@@ -23,32 +23,13 @@
 
 ## `// whoami`
 
-<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/whoami.jpg" width="100%" alt="Working in the dark" />
-
-I'm **Mohammad Mahdi**, a DevOps engineer and junior backend developer from **Urmia**, studying Computer Engineering at **Islamic Azad University of Urmia**. I work with the **[Tecso-Dev](https://github.com/Tecso-Dev)** team, building and automating backend systems in **Go** and **Python** and shipping them on **Docker** and **Kubernetes**. I also build apps with **Dart / Flutter** and spend my free time exploring **machine learning and deep learning**. I like turning messy manual work into clean, repeatable pipelines.
-
-```yaml
-name:      Mohammad Mahdi Nasirzadeh
-role:      DevOps Engineer / Junior Backend Dev
-location:  Urmia, Iran
-org:       Tecso-Dev
-studying:  Computer Engineering @ IAU Urmia
-stack:     [Go, Python, Docker, Kubernetes, Dart, Flutter]
-learning:  [ML, DL, AI]
-building:  Sarmiz
-speaks:    [English, Persian, Turkish]
-status:    open to collaboration
-```
-
-<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
-
-## `// terminal`
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/terminal.svg" width="100%" alt="Terminal" />
+<img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/whoami-card.svg" width="100%" alt="whoami - Mohammad Mahdi Nasirzadeh" />
 
 </div>
+
+I'm **Mohammad Mahdi**, a DevOps engineer and junior backend developer from **Urmia**, studying Computer Engineering at **Islamic Azad University of Urmia**. I work with the **[Tecso-Dev](https://github.com/Tecso-Dev)** team, building and automating backend systems in **Go** and **Python** and shipping them on **Docker** and **Kubernetes**. I also build apps with **Dart / Flutter** and spend my free time exploring **machine learning and deep learning**. I like turning messy manual work into clean, repeatable pipelines.
 
 <img src="https://raw.githubusercontent.com/Moh4mmadNSZ/Moh4mmadNSZ/main/assets/divider.svg" width="100%" alt="" />
 
