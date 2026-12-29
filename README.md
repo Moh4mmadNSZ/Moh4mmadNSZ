@@ -11,7 +11,8 @@
 <a href="https://github.com/Moh4mmadNSZ"><img src="https://img.shields.io/badge/GitHub-Moh4mmadNSZ-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=1a1a1a" alt="GitHub" /></a>&nbsp;
 <a href="mailto:nasirzadehmohammad180@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000&color=1a1a1a" alt="Email" /></a>&nbsp;
 <a href="https://t.me/Moh4mmad_NSZ"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=000000&color=1a1a1a" alt="Telegram" /></a>&nbsp;
-<a href="https://github.com/Tecso-Dev"><img src="https://img.shields.io/badge/Tecso--Dev-Team-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=1a1a1a" alt="Tecso-Dev" /></a>
+<a href="https://github.com/Tecso-Dev"><img src="https://img.shields.io/badge/Tecso--Dev-Team-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=1a1a1a" alt="Tecso-Dev" /></a>&nbsp;
+<a href="https://moh4mmadnsz.github.io/go-personal-blog/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMHoiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=000000&color=1a1a1a" alt="Portfolio" /></a>
 
 <br /><br />
 
